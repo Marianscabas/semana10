@@ -1,0 +1,5 @@
+Las metodologias agiles permiten organizar el trabajo de
+ una comunidad en pasos pequenos y manejables, 
+ evitando que un proyecto se sienta gigante e inalcanzable.
+  Al usar un backlog, se puede priorizar lo que realmente importa primero,
+  las lo cual ayuda a que los recursos limitados de un proceso de participacion ciudadana se usen de forma inteligente. La automatizacion, por su parte, libera tiempo que antes se gastaba en tareas repetitivas, permitiendo que las personas se enfoquen en resolver los problemas de fondo. Canales como Telegram facilitan que la comunidad este informada en tiempo real, sin depender de que alguien revise manualmente cada caso. Ademas, trabajar de forma iterativa permite corregir errores rapido y mejorar la solucion con cada entrega. Todo esto en conjunto genera mas confianza, transparencia y trazabilidad en los procesos comunitarios, lo cual fortalece la participacion ciudadana a largo plazo.

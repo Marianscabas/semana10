@@ -1,0 +1,10 @@
+Flujo de automatizacion propuesto:
+
+Evento que activa el flujo:
+Se registra un nuevo reporte o incidencia en el sistema.
+
+Mensaje que se enviaria a Telegram:
+"Nuevo reporte recibido. Revisar sistema para mas detalles."
+
+Informacion que no deberia enviarse por seguridad:
+Nombres completos, numeros de documento de identidad, direcciones, telefonos, claves, tokens ni ningun otro dato sensible o personal. El mensaje debe limitarse a avisar que hay un reporte nuevo, sin exponer datos privados.
