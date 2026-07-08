@@ -1,4 +1,38 @@
-Pregunta 1: Una lista priorizada de tareas o funcionalidades por desarrollar.
-Pregunta 2: Una forma breve de expresar que necesita un usuario y para que lo necesita.
-Pregunta 3: Automatizar tareas repetitivas y notificaciones de seguimiento no sensibles.
-Pregunta 4: Como canal de coordinacion, convocatoria y notificacion comunitaria.
+╔═══════════════════════════════════════════════════════╗
+║      PREGUNTAS Y RESPUESTAS - SEMANA 10                 ║
+╚═══════════════════════════════════════════════════════╝
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[PREGUNTA 1]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Qué es un backlog?
+
+>>> Una lista priorizada de tareas o funcionalidades por desarrollar
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[PREGUNTA 2]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Qué es una user story?
+
+>>> Una forma breve de expresar qué necesita un usuario y para qué lo necesita
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[PREGUNTA 3]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Cuál es el objetivo de la automatización?
+
+>>> Automatizar tareas repetitivas y notificaciones de seguimiento no sensibles
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[PREGUNTA 4]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+¿Para qué usar Telegram en este proyecto?
+
+>>> Como canal de coordinación, convocatoria y notificación comunitaria

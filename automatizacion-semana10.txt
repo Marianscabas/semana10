@@ -1,10 +1,36 @@
-Flujo de automatizacion propuesto:
+╔═══════════════════════════════════════════════════════╗
+║      AUTOMATIZACIÓN - SEMANA 10                         ║
+╚═══════════════════════════════════════════════════════╝
 
-Evento que activa el flujo:
-Se registra un nuevo reporte o incidencia en el sistema.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[FLUJO DE AUTOMATIZACIÓN PROPUESTO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Mensaje que se enviaria a Telegram:
-"Nuevo reporte recibido. Revisar sistema para mas detalles."
+┌─ EVENTO DISPARADOR ─────────────────────────────────┐
+│                                                     │
+│  Se registra un nuevo reporte o incidencia en el   │
+│  sistema                                            │
+│                                                     │
+└─────────────────────────────────────────────────────┘
 
-Informacion que no deberia enviarse por seguridad:
-Nombres completos, numeros de documento de identidad, direcciones, telefonos, claves, tokens ni ningun otro dato sensible o personal. El mensaje debe limitarse a avisar que hay un reporte nuevo, sin exponer datos privados.
+┌─ NOTIFICACIÓN TELEGRAM ─────────────────────────────┐
+│                                                     │
+│  "Nuevo reporte recibido. Revisar sistema para      │
+│   más detalles."                                    │
+│                                                     │
+└─────────────────────────────────────────────────────┘
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[DATOS PROHIBIDOS POR SEGURIDAD]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[ ] Nombres completos
+[ ] Números de documento de identidad
+[ ] Direcciones
+[ ] Teléfonos
+[ ] Claves
+[ ] Tokens
+[ ] Datos sensibles o personales
+
+[X] Solo avisar que hay un reporte nuevo
+[X] Sin exponer datos privados

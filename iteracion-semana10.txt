@@ -1,11 +1,36 @@
-Tareas del backlog que haria primero:
-1. Como ciudadano quiero registrar una incidencia para dejar evidencia del caso.
-2. Como coordinador quiero recibir una alerta en Telegram para revisar un nuevo reporte.
+╔═══════════════════════════════════════════════════════╗
+║      ITERACIÓN - SEMANA 10                              ║
+╚═══════════════════════════════════════════════════════╝
 
-Por que son las mas importantes:
-Porque sin el registro de la incidencia no existe informacion que seguir, y sin la alerta al coordinador nadie se entera de que hay un reporte nuevo que revisar. Estas dos tareas son la base para que el resto del flujo funcione.
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[PLAN DE TRABAJO]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-Definicion de "terminado":
-1. La funcionalidad funciona correctamente.
-2. Fue probada al menos una vez antes de subirla.
-3. Quedo registrada en Git con un commit claro.
+Tareas del backlog a realizar primero:
+
+1. Como ciudadano quiero registrar una incidencia
+   para dejar evidencia del caso.
+
+2. Como coordinador quiero recibir una alerta en Telegram
+   para revisar un nuevo reporte.
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[RAZÓN DE PRIORIDAD]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Sin el registro de la incidencia:
+  -> No existe información que seguir
+
+Sin la alerta al coordinador:
+  -> Nadie se entera de que hay un reporte nuevo que revisar
+
+Conclusión:
+  ** Estas dos tareas son la base para que el resto del flujo funcione
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+[CRITERIOS DE ACEPTACIÓN]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+[X] La funcionalidad funciona correctamente
+[X] Fue probada al menos una vez antes de subirla
+[X] Quedó registrada en Git con un commit claro
